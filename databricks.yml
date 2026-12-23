@@ -1,0 +1,21 @@
+bundle:
+  name: databricks_pro
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    description: The catalog to use
+    default: main
+  schema:
+    description: The schema to use
+    default: databricks_pro
+
+targets:
+  dev:
+    default: true
+    mode: development
+
+  prod:
+    mode: production
